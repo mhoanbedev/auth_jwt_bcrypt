@@ -10,7 +10,7 @@ const port: number | string = process.env.PORT || 3000;
 dotenv.config();
 database.connect();
 
-
+app.set("trust proxy", 1);
 
 app.use(cors())
 app.use(express.json());

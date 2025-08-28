@@ -9,5 +9,5 @@ export const authLimit = rateLimit({
         message : "Quá nhiều request, vui lòng thử lại sau 15 phút!"
     },
     standardHeaders : true,
-    legacyHeaders :  true
+    legacyHeaders :  false
 })
